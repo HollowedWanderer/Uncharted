@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.hollowed.uncharted.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TrunkPlacerTypeInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
